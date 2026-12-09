@@ -16,7 +16,6 @@ cpu_top
 ├── u_alu        (ALU.sv)          — 8-bit Arithmetic Logic Unit
 │   ├── adder.sv                   — 8-bit Ripple-Carry Adder
 │   ├── subtractor.sv              — 8-bit Subtractor
-│   └── mux.sv                     — Operation Output Mux
 └── CU           (control_unit.sv) — 12-State FSM Control Unit
 ```
 
